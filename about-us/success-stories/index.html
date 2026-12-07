@@ -12,6 +12,7 @@
 	<title>Success Stories – Client Results with Zoho & AI | GoBizIT</title>
 	<link rel="canonical" href="https://gobizit.ai/about-us/success-stories/" />
 <link rel="alternate" hreflang="en" href="https://gobizit.ai/about-us/success-stories/" />
+<link rel="alternate" hreflang="es" href="https://gobizit.ai/es/about-us/success-stories/" />
 <link rel="alternate" hreflang="x-default" href="https://gobizit.ai/about-us/success-stories/" />
 	<meta property="og:locale" content="en_US" />
 	<meta property="og:type" content="article" />
@@ -144,7 +145,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #gbi-lang .gbi-menu a:hover{background:#f2f6ff}
 #gbi-lang .gbi-menu a.gbi-cur{background:#eef2f7;font-weight:700}
 #gbi-lang .gbi-code{font-weight:700;font-size:12px;color:#0a55a5;width:22px}
-</style><details id="gbi-lang"><summary><svg class="gbi-globe" viewBox="0 0 24 24" fill="none" stroke="#0a55a5" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>EN</summary><div class="gbi-menu"><a href="#" class="gbi-cur"><span class="gbi-code">EN</span>English</a><a href="/es/about-us/" class=""><span class="gbi-code">ES</span>Español</a></div></details>
+</style><details id="gbi-lang"><summary><svg class="gbi-globe" viewBox="0 0 24 24" fill="none" stroke="#0a55a5" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>EN</summary><div class="gbi-menu"><a href="#" class="gbi-cur"><span class="gbi-code">EN</span>English</a><a href="/es/about-us/success-stories/" class=""><span class="gbi-code">ES</span>Español</a></div></details>
 
 
 <a class="skip-link screen-reader-text" href="/about-us/success-stories/#content">Skip to content</a>
@@ -563,6 +564,43 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .sst-logo-link{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;width:100%;height:100%}
 .sst-logo-link:hover img{transform:scale(1.04)}
 .sst-logo img{transition:transform .2s}
+
+/* H&H Outfitters success story (added) */
+.sst-logo--video{padding:0;overflow:hidden;background:#2a1c10;height:auto;aspect-ratio:1030/588}
+.sst-logo--video img,.sst-story-top .sst-logo--video img{max-height:none;max-width:none;width:100%;height:100%;object-fit:cover}
+.sst-story-top .sst-logo--video{padding:0;background:#2a1c10;border:0}
+.sst-person--text{line-height:1.3}
+/* video embed: same pattern as .zai-video on the Zoho AI Services page */
+.sst-video{max-width:900px;margin:0 auto;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 44px rgba(19,32,145,.14);background:#000}
+.sst-video .r{position:relative;padding-top:56.25%}
+.sst-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sst-video-sec{padding:64px 0 0}
+/* 4th card (H&H) sits centred under the row of three on desktop */
+@media (min-width:1025px){
+ .sst-track > .sst-card:nth-child(4):last-child{grid-column:2}
+}
+/* at a glance */
+.sst-glance{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin-bottom:18px}
+.sst-glance h4{display:flex;align-items:center;gap:10px;font-size:17px;text-transform:uppercase;letter-spacing:.06em;color:var(--navy);margin-bottom:14px}
+.sst-glance dl{display:grid;grid-template-columns:minmax(110px,auto) 1fr;gap:10px 20px;margin:0}
+.sst-glance dt{font-weight:700;color:var(--navy);font-size:15px}
+.sst-glance dd{margin:0;font-size:16px}
+.sst-glance dd a{color:var(--accent);text-decoration:underline}
+/* how it works steps */
+.sst-steps{list-style:none;counter-reset:s;margin:0;padding:0}
+.sst-steps li{position:relative;padding-left:42px;margin-bottom:14px;font-size:16px;min-height:28px}
+.sst-steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:#E8EDFF;color:var(--navy);font-size:14px;font-weight:700;display:grid;place-items:center}
+.sst-steps li:last-child{margin-bottom:0}
+.sst-cta-box p a{color:#fff;text-decoration:underline}
+@media (max-width:1024px){
+ .sst-track{grid-template-columns:repeat(4,minmax(300px,1fr))}
+}
+@media (max-width:767px){
+ .sst-track{grid-template-columns:repeat(4,85%)}
+ .sst-glance dl{grid-template-columns:1fr;gap:2px 0}
+ .sst-glance dd{margin-bottom:8px}
+ .sst-video-sec{padding:40px 0 0}
+}
 </style>
 
 <section class="sst-hero">
@@ -618,8 +656,18 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         </div>
         <a class="sst-cover" href="#gmnr" aria-label="Read the GMNR Consultants success story"></a>
       </article>
+      <article class="sst-card">
+        <div class="sst-logo sst-logo--video"><a class="sst-logo-link" href="https://www.hyh.com.ar/" target="_blank" rel="nofollow noopener noreferrer" aria-label="H&amp;H Outfitters"><img src="/wp-content/uploads/success-stories/hh-outfitters-video.jpg" alt="H&amp;H Outfitters video: the team at their desks under the H&amp;H sign" width="1030" height="588" loading="lazy"></a></div>
+        <h3>H&amp;H Outfitters</h3>
+        <p>H&amp;H Outfitters now gets a temperature rating, the reason behind it and a ready-to-read briefing on every new web lead, generated by Claude inside Zoho CRM the moment the lead arrives.</p>
+        <div class="sst-card-foot">
+          <div class="sst-person sst-person--text"><div>H&amp;H Outfitters<small>Zoho CRM + Claude</small></div></div>
+          <span class="sst-more">Read</span>
+        </div>
+        <a class="sst-cover" href="/about-us/success-stories/hh-outfitters/" aria-label="Read the H&amp;H Outfitters success story"></a>
+      </article>
     </div>
-    <div class="sst-dots" id="sst-dots"><button class="on" aria-label="Story 1"></button><button aria-label="Story 2"></button><button aria-label="Story 3"></button></div>
+    <div class="sst-dots" id="sst-dots"><button class="on" aria-label="Story 1"></button><button aria-label="Story 2"></button><button aria-label="Story 3"></button><button aria-label="Story 4"></button></div>
   </div>
 </section>
 
