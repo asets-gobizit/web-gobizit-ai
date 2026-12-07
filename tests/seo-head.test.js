@@ -150,7 +150,7 @@ test('Zoho PageSense is the first thing in every HTML document head, once', () =
     const raw = fs.readFileSync(file);
     return !raw.includes(0) && raw.includes(Buffer.from('<head>'));
   });
-  assert.equal(pages.length, 65);
+  assert.equal(pages.length, 68);
   for (const file of pages) {
     const rel = path.relative(root, file).split(path.sep).join('/');
     const html = fs.readFileSync(file, 'utf8');
