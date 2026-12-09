@@ -24,6 +24,17 @@
 - [Nuestro enfoque](https://gobizit.ai/es/our-approach/): Metodología de diagnóstico e implementación.
 - [Contacto](https://gobizit.ai/es/contact-us/): Hablar sobre un proyecto de CRM, RevOps o IA.
 
+## French
+
+- [Accueil](https://gobizit.ai/fr/): Conseil en CRM et RevOps propulsé par l'IA.
+- [Services](https://gobizit.ai/fr/services/): Agents IA, automatisation et intégration CRM.
+- [AI Jumpstart (FR)](https://gobizit.ai/fr/services/ai-jumpstart/): Audit gratuit des tâches par l'IA en 20 minutes : recense les tâches récurrentes, évalue ce que l'IA peut prendre en charge et indique par où commencer.
+- [Agent téléphonique IA (FR)](https://gobizit.ai/fr/services/ai-phone-agent/): Réceptionniste vocal IA 24 h/24 et 7 j/7 qui répond aux appels, qualifie, prend des rendez-vous et transfère à une personne. Démo : +1 213 212 3101.
+- [Services Zoho AI (FR)](https://gobizit.ai/fr/services/zoho-ai-services/): Zoho MCP, agents IA et applications Zoho Catalyst.
+- [Solutions](https://gobizit.ai/fr/solutions/): Solutions IA pratiques pour la vente B2B.
+- [Notre approche](https://gobizit.ai/fr/our-approach/): Méthodologie de diagnostic et de mise en œuvre.
+- [Contact](https://gobizit.ai/fr/contact-us/): Parler d'un projet CRM, RevOps ou IA.
+
 ## Specialist solutions
 
 - [Hunter](https://gobizit.ai/solutions/hunter-io/): Verified lead discovery and email outreach setup.

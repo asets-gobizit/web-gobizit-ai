@@ -5,288 +5,336 @@
     <loc>https://gobizit.ai/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/" />
   </url>
   <url>
     <loc>https://gobizit.ai/about-us/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/about-us/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/about-us/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/about-us/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/about-us/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/about-us/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/about-us/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/about-us/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/about-us/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/about-us/" />
   </url>
   <url>
     <loc>https://gobizit.ai/about-us/success-stories/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/about-us/success-stories/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/about-us/success-stories/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/about-us/success-stories/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/about-us/success-stories/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/about-us/success-stories/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/about-us/success-stories/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/about-us/success-stories/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/about-us/success-stories/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/about-us/success-stories/" />
   </url>
   <url>
     <loc>https://gobizit.ai/about-us/success-stories/hh-outfitters/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/about-us/success-stories/hh-outfitters/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/about-us/success-stories/hh-outfitters/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/about-us/success-stories/hh-outfitters/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/about-us/success-stories/hh-outfitters/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/about-us/success-stories/hh-outfitters/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/about-us/success-stories/hh-outfitters/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/about-us/success-stories/hh-outfitters/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/about-us/success-stories/hh-outfitters/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/about-us/success-stories/hh-outfitters/" />
   </url>
   <url>
     <loc>https://gobizit.ai/blogs/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/blogs/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/blogs/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/blogs/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/blogs/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/blogs/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/blogs/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/blogs/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/blogs/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/blogs/" />
   </url>
   <url>
     <loc>https://gobizit.ai/contact-us/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/contact-us/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/contact-us/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/contact-us/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/contact-us/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/contact-us/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/contact-us/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/contact-us/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/contact-us/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/contact-us/" />
   </url>
   <url>
     <loc>https://gobizit.ai/faqs/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/faqs/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/faqs/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/faqs/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/faqs/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/faqs/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/faqs/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/faqs/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/faqs/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/faqs/" />
   </url>
   <url>
     <loc>https://gobizit.ai/our-approach/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/our-approach/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/our-approach/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/our-approach/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/our-approach/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/our-approach/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/our-approach/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/our-approach/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/our-approach/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/our-approach/" />
   </url>
   <url>
     <loc>https://gobizit.ai/services/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/services/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/" />
   </url>
   <url>
     <loc>https://gobizit.ai/services/ai-jumpstart/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/ai-jumpstart/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/ai-jumpstart/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/ai-jumpstart/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/ai-jumpstart/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/services/ai-jumpstart/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/ai-jumpstart/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/ai-jumpstart/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/ai-jumpstart/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/ai-jumpstart/" />
   </url>
   <url>
     <loc>https://gobizit.ai/services/ai-phone-agent/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/ai-phone-agent/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/ai-phone-agent/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/ai-phone-agent/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/ai-phone-agent/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/services/ai-phone-agent/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/ai-phone-agent/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/ai-phone-agent/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/ai-phone-agent/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/ai-phone-agent/" />
   </url>
   <url>
     <loc>https://gobizit.ai/solutions/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/solutions/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/" />
   </url>
   <url>
     <loc>https://gobizit.ai/solutions/hunter-io/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/hunter-io/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/hunter-io/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/hunter-io/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/hunter-io/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/solutions/hunter-io/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/hunter-io/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/hunter-io/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/hunter-io/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/hunter-io/" />
   </url>
   <url>
     <loc>https://gobizit.ai/solutions/outplay-ai/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/outplay-ai/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/outplay-ai/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/outplay-ai/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/outplay-ai/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/solutions/outplay-ai/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/outplay-ai/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/outplay-ai/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/outplay-ai/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/outplay-ai/" />
   </url>
   <url>
     <loc>https://gobizit.ai/solutions/super-agi/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/super-agi/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/super-agi/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/super-agi/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/super-agi/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/solutions/super-agi/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/super-agi/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/super-agi/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/super-agi/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/super-agi/" />
   </url>
   <url>
     <loc>https://gobizit.ai/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
   </url>
   <url>
     <loc>https://gobizit.ai/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
   </url>
   <url>
     <loc>https://gobizit.ai/2026/02/19/whatsapp-in-zoho-marketing-automation/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/2026/02/19/whatsapp-in-zoho-marketing-automation/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
   </url>
   <url>
     <loc>https://gobizit.ai/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
   </url>
   <url>
     <loc>https://gobizit.ai/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
   </url>
   <url>
     <loc>https://gobizit.ai/2026/09/10/why-is-hubspot-an-ai-powered-crm/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/2026/09/10/why-is-hubspot-an-ai-powered-crm/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
   </url>
   <url>
     <loc>https://gobizit.ai/2026/02/19/when-to-use-zoho-crm/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/when-to-use-zoho-crm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/when-to-use-zoho-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/when-to-use-zoho-crm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/when-to-use-zoho-crm/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/2026/02/19/when-to-use-zoho-crm/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/when-to-use-zoho-crm/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/when-to-use-zoho-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/when-to-use-zoho-crm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/when-to-use-zoho-crm/" />
   </url>
   <url>
     <loc>https://gobizit.ai/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
   </url>
   <url>
     <loc>https://gobizit.ai/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
   </url>
 <url>
@@ -299,65 +347,285 @@
     <loc>https://gobizit.ai/solutions/ai-website-assistant/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/ai-website-assistant/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/website-ai-chat-assistant/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/ai-website-assistant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/ai-website-assistant/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/solutions/website-ai-chat-assistant/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/ai-website-assistant/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/website-ai-chat-assistant/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/ai-website-assistant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/ai-website-assistant/" />
   </url>
   <url>
     <loc>https://gobizit.ai/solutions/website-building/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/website-building/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/website-building/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/website-building/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/website-building/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/solutions/website-building/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/website-building/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/website-building/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/website-building/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/website-building/" />
   </url>
   <url>
     <loc>https://gobizit.ai/services/zoho-ai-services/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/zoho-ai-services/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/zoho-ai-services/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/zoho-ai-services/" />
   </url>
   <url>
     <loc>https://gobizit.ai/privacy-policy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/privacy-policy/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/privacy-policy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/privacy-policy/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/privacy-policy/" />
   </url>
   <url>
     <loc>https://gobizit.ai/terms-and-conditions/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/terms-and-conditions/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/terms-and-conditions/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/terms-and-conditions/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/terms-and-conditions/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/terms-and-conditions/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/terms-and-conditions/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/terms-and-conditions/" />
   </url>
   <url>
     <loc>https://gobizit.ai/sms-opt-in/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/sms-opt-in/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/sms-opt-in/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/sms-opt-in/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/sms-opt-in/" />
   </url>
   <url>
     <loc>https://gobizit.ai/es/sms-opt-in/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/sms-opt-in/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/sms-opt-in/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/sms-opt-in/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/sms-opt-in/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/about-us/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/about-us/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/about-us/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/about-us/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/about-us/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/about-us/success-stories/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/about-us/success-stories/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/about-us/success-stories/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/about-us/success-stories/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/about-us/success-stories/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/about-us/success-stories/hh-outfitters/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/about-us/success-stories/hh-outfitters/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/about-us/success-stories/hh-outfitters/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/about-us/success-stories/hh-outfitters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/about-us/success-stories/hh-outfitters/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/blogs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/blogs/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/blogs/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/blogs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/blogs/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/contact-us/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/contact-us/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/contact-us/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/contact-us/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/contact-us/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/faqs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/faqs/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/faqs/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/faqs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/faqs/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/our-approach/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/our-approach/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/our-approach/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/our-approach/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/our-approach/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/services/ai-jumpstart/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/ai-jumpstart/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/ai-jumpstart/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/ai-jumpstart/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/ai-jumpstart/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/services/ai-phone-agent/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/ai-phone-agent/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/ai-phone-agent/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/ai-phone-agent/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/ai-phone-agent/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/solutions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/solutions/hunter-io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/hunter-io/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/hunter-io/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/hunter-io/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/hunter-io/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/solutions/outplay-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/outplay-ai/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/outplay-ai/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/outplay-ai/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/outplay-ai/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/solutions/super-agi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/super-agi/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/super-agi/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/super-agi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/super-agi/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/introducing-new-options-for-more-flexible-validation-rules-in-crm/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/offering-maximum-value-to-your-customer-using-zoho-crm/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/2026/02/19/whatsapp-in-zoho-marketing-automation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/whatsapp-in-zoho-marketing-automation/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/08/17/how-much-does-a-zoho-ai-website-assistant-cost/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/08/30/zoho-vs-salesforce-vs-hubspot-ai-website-chat-cost/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/2026/09/10/why-is-hubspot-an-ai-powered-crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/09/10/why-is-hubspot-an-ai-powered-crm/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/2026/02/19/when-to-use-zoho-crm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/when-to-use-zoho-crm/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/when-to-use-zoho-crm/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/when-to-use-zoho-crm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/when-to-use-zoho-crm/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/why-the-discovery-phase-is-crucial-for-zoho-implementation/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/2026/02/19/zoho-salesiqs-chatbots-are-now-multilingual/" />
+  </url>
+<url>
+    <loc>https://gobizit.ai/fr/solutions/ai-website-assistant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/ai-website-assistant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/website-ai-chat-assistant/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/ai-website-assistant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/ai-website-assistant/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/solutions/website-building/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/website-building/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/website-building/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/solutions/website-building/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/solutions/website-building/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/services/zoho-ai-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/zoho-ai-services/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/zoho-ai-services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/zoho-ai-services/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/privacy-policy/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/terms-and-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/terms-and-conditions/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/sms-opt-in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/sms-opt-in/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/sms-opt-in/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/sms-opt-in/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/sms-opt-in/" />
   </url>
 </urlset>
