@@ -156,6 +156,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/ai-phone-agent/" />
   </url>
   <url>
+    <loc>https://gobizit.ai/es/services/zoho-ai-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/zoho-ai-services/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/zoho-ai-services/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/zoho-ai-services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/zoho-ai-services/" />
+  </url>
+  <url>
     <loc>https://gobizit.ai/solutions/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/solutions/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/solutions/" />
@@ -374,6 +381,7 @@
   <url>
     <loc>https://gobizit.ai/services/zoho-ai-services/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/zoho-ai-services/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/zoho-ai-services/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/zoho-ai-services/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/zoho-ai-services/" />
   </url>
@@ -604,6 +612,7 @@
   <url>
     <loc>https://gobizit.ai/fr/services/zoho-ai-services/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/zoho-ai-services/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/zoho-ai-services/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/zoho-ai-services/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/zoho-ai-services/" />
   </url>
