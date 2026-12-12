@@ -10,6 +10,7 @@ const root = path.join(__dirname, '..');
 const source = fs.readFileSync(path.join(root, 'wv-site-greeting.js'), 'utf8');
 const SKIP_PREFIXES = ['survey/', '_to_delete/', 'wp-content/'];
 const SCRIPT_TAG = '<script src="/wv-site-greeting.js" defer></script>';
+const ENDPOINT = 'https://wv-greetings-714119021.development.catalystserverless.com/server/wv-greeting/message';
 
 function walk(dir, out = []) {
   for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -21,12 +22,56 @@ function walk(dir, out = []) {
   return out;
 }
 
-function run(code, { host, pathname, search = '', cookie = '', meta = '', storage, clock, ready }) {
+function makeNode(tag) {
+  return {
+    tag,
+    id: '',
+    className: '',
+    type: '',
+    href: '',
+    target: '',
+    rel: '',
+    children: [],
+    setAttribute() {},
+    getAttribute() {
+      return null;
+    },
+    appendChild(child) {
+      this.children.push(child);
+      return child;
+    },
+    addEventListener() {}
+  };
+}
+
+function collect(node, pred, acc = []) {
+  if (pred(node)) acc.push(node);
+  if (node.children) {
+    for (const child of node.children) collect(child, pred, acc);
+  }
+  return acc;
+}
+
+function run(code, { host, pathname, search = '', cookie = '', meta = '', storage, clock, ready, response, chatwindow = true }) {
   const fetches = [];
   const timers = [];
   const infoCalls = [];
   const session = storage || new Map();
   const originalReady = ready || function originalReady() {};
+  const head = makeNode('head');
+  const body = makeNode('body');
+  const salesiq = {
+    ready: originalReady,
+    visitor: {
+      uniqueuserid() {
+        return '';
+      },
+      info(payload) {
+        infoCalls.push(payload);
+      }
+    }
+  };
+  if (chatwindow) salesiq.chatwindow = { visible() {} };
   const sandbox = {
     location: { hostname: host, pathname, search },
     sessionStorage: {
@@ -39,50 +84,68 @@ function run(code, { host, pathname, search = '', cookie = '', meta = '', storag
     },
     document: {
       cookie,
+      head,
+      body,
+      documentElement: makeNode('html'),
+      visibilityState: 'visible',
       querySelector(sel) {
         if (sel === 'meta[name="wv-greeting"]' && meta) {
           return { getAttribute: () => meta };
         }
         return null;
       },
+      getElementById() {
+        return null;
+      },
+      createElement(tag) {
+        return makeNode(tag);
+      },
+      createTextNode(text) {
+        return { text };
+      },
       addEventListener() {}
     },
     fetch(url, opts) {
       fetches.push({ url, opts });
-      return Promise.resolve({ ok: true, status: 204 });
+      const status = response ? response.status : 204;
+      const bodyJson = response ? response.body : null;
+      return Promise.resolve({
+        status,
+        json() {
+          return Promise.resolve(bodyJson);
+        }
+      });
     },
     setTimeout(fn, ms) {
       timers.push({ fn, ms });
       return timers.length;
     },
-    $zoho: {
-      salesiq: {
-        ready: originalReady,
-        visitor: {
-          uniqueuserid() {
-            return '';
-          },
-          info(payload) {
-            infoCalls.push(payload);
-          }
-        }
-      }
-    }
+    URLSearchParams,
+    $zoho: { salesiq }
   };
   sandbox.window = sandbox;
   sandbox.Date = { now: () => clock };
   vm.createContext(sandbox);
   vm.runInContext(code, sandbox, { filename: 'wv-site-greeting.js' });
-  return { fetches, timers, session, infoCalls, sandbox, originalReady };
+  return { fetches, timers, session, infoCalls, sandbox, originalReady, body };
 }
 
-test('greeting script keeps the proven Catalyst rules', () => {
-  assert.match(source, /var ENDPOINT = 'https:\/\/wv-greetings-714119021\.development\.catalystserverless\.com\/server\/wv-greeting\/greet';/);
+test('greeting script draws a bubble from GET /message and does not call SalesIQ proactive', () => {
+  assert.match(source, /var ENDPOINT = 'https:\/\/wv-greetings-714119021\.development\.catalystserverless\.com\/server\/wv-greeting\/message';/);
   assert.match(source, /var WAIT_MS = 180000;/);
-  assert.match(source, /var ALLOWED_HOSTS = \["gobizit\.ai", "www\.gobizit\.ai"\];/);
-  assert.match(source, /headers: \{ 'Content-Type': 'text\/plain;charset=UTF-8' \}/);
-  assert.match(source, /function zldtFromCookie\(\)/);
-  assert.match(source, /return zldtFromCookie\(\);/);
+  assert.match(source, /var TEST_WAIT_MS = 15000;/);
+  assert.match(source, /var ALLOWED_HOSTS = \['gobizit\.ai', 'www\.gobizit\.ai'\];/);
+  assert.match(source, /method: 'GET'/);
+  assert.match(source, /credentials: 'omit'/);
+  assert.match(source, /data\.ok !== true/);
+  assert.match(source, /chatwindow\.visible\('show'\)/);
+  assert.doesNotMatch(source, /\/greet/);
+  assert.doesNotMatch(source, /method:\s*'POST'/);
+  assert.doesNotMatch(source, /zldtFromCookie/);
+  assert.doesNotMatch(source, /uniqueuserid/);
+  assert.doesNotMatch(source, /document\.cookie/);
+  assert.doesNotMatch(source, /\buvid\b/);
+  assert.doesNotMatch(source, /\.innerHTML/);
   assert.doesNotMatch(source, /vercel\.app/);
   assert.doesNotMatch(source, /survey\.gobizit\.ai/);
 });
@@ -117,19 +180,25 @@ test('middleware is not involved in loading the greeting', () => {
   assert.equal(middleware.includes('wv-greeting'), false);
 });
 
-test('a full page load records first-seen once and posts the page open when the wait elapses', async () => {
+test('a full page load records first-seen once and fetches the current page when the wait elapses', async () => {
   const storage = new Map();
+  let originalCalled = false;
   const home = run(source, {
     host: 'gobizit.ai',
     pathname: '/',
     storage,
-    clock: 1_000
+    clock: 1_000,
+    ready() {
+      originalCalled = true;
+    }
   });
   assert.equal(storage.get('wv_site_first_seen'), '1000');
   assert.equal(home.fetches.length, 0);
   assert.equal(home.timers.length, 1);
   assert.equal(home.timers[0].ms, 180_000);
-  assert.equal(home.sandbox.$zoho.salesiq.ready, home.originalReady);
+  assert.notEqual(home.sandbox.$zoho.salesiq.ready, home.originalReady);
+  home.sandbox.$zoho.salesiq.ready();
+  assert.equal(originalCalled, true);
 
   const moved = run(source, {
     host: 'www.gobizit.ai',
@@ -148,34 +217,138 @@ test('a full page load records first-seen once and posts the page open when the 
     cookie: 'other=1; kiwicrm-_zldt=uvid-es',
     meta: 'Hola',
     storage,
-    clock: 181_000
+    clock: 181_000,
+    response: {
+      status: 200,
+      body: {
+        ok: true,
+        lang: 'es',
+        message: 'Hola https://gobizit.zohobookings.com/free.'
+      }
+    }
   });
   assert.equal(due.fetches.length, 1);
-  assert.equal(due.fetches[0].url, 'https://wv-greetings-714119021.development.catalystserverless.com/server/wv-greeting/greet');
-  assert.equal(due.fetches[0].opts.method, 'POST');
+  const url = new URL(due.fetches[0].url);
+  assert.equal(`${url.origin}${url.pathname}`, ENDPOINT);
+  assert.equal(url.searchParams.get('host'), 'gobizit.ai');
+  assert.equal(url.searchParams.get('path'), '/es/solutions/website-building/');
+  assert.equal(due.fetches[0].opts.method, 'GET');
   assert.equal(due.fetches[0].opts.mode, 'cors');
   assert.equal(due.fetches[0].opts.credentials, 'omit');
-  assert.equal(due.fetches[0].opts.headers['Content-Type'], 'text/plain;charset=UTF-8');
-  assert.deepEqual(JSON.parse(due.fetches[0].opts.body), {
-    uvid: 'uvid-es',
-    host: 'gobizit.ai',
-    path: '/es/solutions/website-building/'
-  });
+  assert.equal(due.fetches[0].opts.body, undefined);
+  assert.equal(JSON.stringify(due.fetches[0]).includes('uvid-es'), false);
   assert.equal(JSON.stringify(due.infoCalls), JSON.stringify([{ wv_greeting: 'Hola' }]));
   await new Promise((resolve) => setImmediate(resolve));
   assert.equal(storage.get('wv_greet_sent'), '1');
+  assert.equal(due.body.children.length, 1);
+  assert.equal(due.body.children[0].id, 'wv-lucy-bubble');
+  const anchors = collect(due.body, (node) => node.tag === 'a');
+  assert.equal(anchors.length, 1);
+  assert.equal(anchors[0].href, 'https://gobizit.zohobookings.com/free');
+  assert.equal(anchors[0].target, '_blank');
+  assert.equal(anchors[0].rel, 'noopener');
+  const labels = collect(due.body, (node) => node.text).map((node) => node.text);
+  assert.equal(labels.includes('Chatear con Lucy'), true);
+  assert.equal(labels.includes('Asistente de IA'), true);
 
   const again = run(source, {
     host: 'gobizit.ai',
     pathname: '/solutions/ai-website-assistant/',
     cookie: 'kiwicrm-_zldt=uvid-es',
     storage,
-    clock: 200_000
+    clock: 200_000,
+    response: {
+      status: 200,
+      body: { ok: true, lang: 'en', message: 'Should not show' }
+    }
   });
   assert.equal(again.fetches.length, 0);
+  assert.equal(again.body.children.length, 0);
 });
 
-test('survey and preview hosts do not schedule or post', () => {
+test('an unmapped page does not count as shown, so a later mapped page can still greet', async () => {
+  const storage = new Map();
+  storage.set('wv_site_first_seen', '1000');
+  const unmapped = run(source, {
+    host: 'gobizit.ai',
+    pathname: '/',
+    storage,
+    clock: 200_000
+  });
+  assert.equal(unmapped.fetches.length, 1);
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.equal(storage.has('wv_greet_sent'), false);
+  assert.equal(unmapped.body.children.length, 0);
+
+  const mapped = run(source, {
+    host: 'gobizit.ai',
+    pathname: '/contact-us/',
+    storage,
+    clock: 210_000,
+    response: {
+      status: 200,
+      body: { ok: true, lang: 'en', message: 'Hi there' }
+    }
+  });
+  assert.equal(mapped.fetches.length, 1);
+  assert.equal(new URL(mapped.fetches[0].url).searchParams.get('path'), '/contact-us/');
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.equal(storage.get('wv_greet_sent'), '1');
+  const labels = collect(mapped.body, (node) => node.text).map((node) => node.text);
+  assert.equal(labels.includes('Chat with Lucy'), true);
+});
+
+test('a response without a usable message does not draw a bubble', async () => {
+  for (const body of [
+    { ok: false, lang: 'en', message: 'nope' },
+    { lang: 'en', message: 'missing ok' },
+    { ok: true, lang: 'en', message: '' },
+    { ok: true, lang: 'en', message: 'x'.repeat(601) },
+    null
+  ]) {
+    const storage = new Map();
+    storage.set('wv_site_first_seen', '1000');
+    const result = run(source, {
+      host: 'gobizit.ai',
+      pathname: '/contact-us/',
+      storage,
+      clock: 200_000,
+      response: { status: 200, body }
+    });
+    await new Promise((resolve) => setImmediate(resolve));
+    assert.equal(storage.has('wv_greet_sent'), false, JSON.stringify(body));
+    assert.equal(result.body.children.length, 0, JSON.stringify(body));
+  }
+});
+
+test('the test query uses a 15 second wait and an opened chat suppresses the greeting', () => {
+  const storage = new Map();
+  storage.set('wv_site_first_seen', '1000');
+  const early = run(source, {
+    host: 'gobizit.ai',
+    pathname: '/contact-us/',
+    search: '?wv_catalyst=1',
+    storage,
+    clock: 10_000
+  });
+  assert.equal(early.fetches.length, 0);
+  assert.equal(early.timers[0].ms, 6_000);
+
+  const opened = new Map();
+  opened.set('wv_site_first_seen', '1000');
+  opened.set('wv_chat_opened', '1');
+  const skipped = run(source, {
+    host: 'gobizit.ai',
+    pathname: '/contact-us/',
+    search: '?wv_catalyst=1',
+    storage: opened,
+    clock: 30_000,
+    response: { status: 200, body: { ok: true, lang: 'en', message: 'Hi' } }
+  });
+  assert.equal(skipped.fetches.length, 0);
+});
+
+test('survey and preview hosts do not schedule or fetch', () => {
   for (const host of ['survey.gobizit.ai', 'web-gobizit-ai-git-cursor-salesiq-site-greeting-dad2-gobizit.vercel.app']) {
     const storage = new Map();
     const result = run(source, {
@@ -191,11 +364,11 @@ test('survey and preview hosts do not schedule or post', () => {
   }
 });
 
-test('a local-only preview host allowlist posts the current path (not committed)', () => {
+test('a local-only preview host allowlist gets the current path (not committed)', () => {
   const previewHost = 'web-gobizit-ai-git-cursor-salesiq-site-greeting-dad2-gobizit.vercel.app';
   const patched = source.replace(
-    'var ALLOWED_HOSTS = ["gobizit.ai", "www.gobizit.ai"];',
-    `var ALLOWED_HOSTS = ["gobizit.ai", "www.gobizit.ai", "${previewHost}"];`
+    "var ALLOWED_HOSTS = ['gobizit.ai', 'www.gobizit.ai'];",
+    `var ALLOWED_HOSTS = ['gobizit.ai', 'www.gobizit.ai', '${previewHost}'];`
   );
   assert.notEqual(patched, source);
 
@@ -218,11 +391,12 @@ test('a local-only preview host allowlist posts the current path (not committed)
     clock: 181_000
   });
   assert.equal(due.fetches.length, 1);
-  assert.deepEqual(JSON.parse(due.fetches[0].opts.body), {
-    uvid: 'preview-uvid',
-    host: previewHost,
-    path: '/es/contact-us/'
-  });
-  assert.equal(due.fetches[0].opts.headers['Content-Type'], 'text/plain;charset=UTF-8');
+  const url = new URL(due.fetches[0].url);
+  assert.equal(url.searchParams.get('host'), previewHost);
+  assert.equal(url.searchParams.get('path'), '/es/contact-us/');
+  assert.equal(due.fetches[0].opts.method, 'GET');
+  assert.equal(due.fetches[0].opts.credentials, 'omit');
+  assert.equal(due.fetches[0].opts.body, undefined);
+  assert.equal(JSON.stringify(due.fetches[0]).includes('preview-uvid'), false);
   assert.equal(source.includes(previewHost), false);
 });
