@@ -175,15 +175,15 @@
       'cursor:pointer;opacity:0;transform:translateY(8px);transition:opacity .25s ease,transform .25s ease;}' +
       '#wv-lucy-bubble.wv-show{opacity:1;transform:none;}' +
       '#wv-lucy-bubble .wv-head{display:flex;align-items:center;gap:10px;padding:12px 40px 4px 14px;}' +
-      '#wv-lucy-bubble .wv-avatar{flex:0 0 36px;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#2563eb,#7c3aed);' +
-      'color:#fff;font-weight:700;font-size:16px;line-height:36px;text-align:center;}' +
+      '#wv-lucy-bubble .wv-avatar{flex:0 0 40px;width:40px;height:40px;border-radius:50%;object-fit:cover;display:block;}' +
+      '#wv-lucy-bubble .wv-fallback{background:#FF8543;color:#FFFFFF;font-weight:700;font-size:16px;line-height:40px;text-align:center;}' +
       '#wv-lucy-bubble .wv-name{font-weight:600;font-size:14px;color:#111827;display:block;}' +
       '#wv-lucy-bubble .wv-role{font-size:12px;color:#6b7280;display:block;}' +
       '#wv-lucy-bubble .wv-body{padding:6px 14px 12px 14px;font-size:14px;color:#1f2937;word-wrap:break-word;overflow-wrap:anywhere;}' +
-      '#wv-lucy-bubble .wv-body a{color:#2563eb;text-decoration:underline;}' +
-      '#wv-lucy-bubble .wv-cta{display:block;width:calc(100% - 28px);margin:0 14px 14px 14px;padding:10px 14px;border-radius:10px;background:#2563eb;' +
-      'color:#fff;font:600 14px/1.2 inherit;text-align:center;cursor:pointer;}' +
-      '#wv-lucy-bubble .wv-cta:hover,#wv-lucy-bubble .wv-cta:focus{background:#1d4ed8;outline:none;}' +
+      '#wv-lucy-bubble .wv-body a{color:#D95D1E;text-decoration:underline;}' +
+      '#wv-lucy-bubble .wv-cta{display:block;width:calc(100% - 28px);margin:0 14px 14px 14px;padding:10px 14px;border-radius:10px;background:#FF8543;' +
+      'color:#FFFFFF;font-weight:600;font-size:14px;line-height:1.2;font-family:inherit;text-align:center;cursor:pointer;}' +
+      '#wv-lucy-bubble .wv-cta:hover,#wv-lucy-bubble .wv-cta:focus,#wv-lucy-bubble .wv-cta:active{background:#E86F2E;outline:none;}' +
       '#wv-lucy-bubble .wv-x{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;background:transparent;color:#6b7280;' +
       'font:400 20px/28px Arial,sans-serif;text-align:center;cursor:pointer;}' +
       '#wv-lucy-bubble .wv-x:hover,#wv-lucy-bubble .wv-x:focus{background:#f3f4f6;color:#111827;outline:none;}' +
@@ -228,6 +228,20 @@
     return node;
   }
 
+  function avatarNode() {
+    var img = document.createElement('img');
+    img.className = 'wv-avatar';
+    img.alt = 'Lucy';
+    img.width = 40;
+    img.height = 40;
+    img.onerror = function () {
+      var badge = el('span', 'wv-avatar wv-fallback', 'L');
+      if (img.parentNode) img.parentNode.replaceChild(badge, img);
+    };
+    img.src = '/lucy-avatar.jpg';
+    return img;
+  }
+
   function showBubble(message, lang) {
     if (document.getElementById(BUBBLE_ID)) return;
     var t = TEXT[lang === 'es' ? 'es' : 'en'];
@@ -240,7 +254,7 @@
     root.setAttribute('lang', lang === 'es' ? 'es' : 'en');
 
     var head = el('div', 'wv-head');
-    head.appendChild(el('span', 'wv-avatar', 'L'));
+    head.appendChild(avatarNode());
     var who = el('span');
     who.appendChild(el('span', 'wv-name', 'Lucy'));
     who.appendChild(el('span', 'wv-role', t.role));
