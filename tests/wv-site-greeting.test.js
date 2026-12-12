@@ -31,14 +31,26 @@ function makeNode(tag) {
     href: '',
     target: '',
     rel: '',
+    src: '',
+    alt: '',
+    parentNode: null,
     children: [],
     setAttribute() {},
     getAttribute() {
       return null;
     },
     appendChild(child) {
+      if (child && typeof child === 'object') child.parentNode = this;
       this.children.push(child);
       return child;
+    },
+    replaceChild(next, prev) {
+      const index = this.children.indexOf(prev);
+      if (index === -1) throw new Error('replaceChild: node not found');
+      this.children.splice(index, 1, next);
+      if (next && typeof next === 'object') next.parentNode = this;
+      if (prev && typeof prev === 'object') prev.parentNode = null;
+      return prev;
     },
     addEventListener() {}
   };
@@ -399,4 +411,80 @@ test('a local-only preview host allowlist gets the current path (not committed)'
   assert.equal(due.fetches[0].opts.body, undefined);
   assert.equal(JSON.stringify(due.fetches[0]).includes('preview-uvid'), false);
   assert.equal(source.includes(previewHost), false);
+});
+
+function styleText(result) {
+  return collect(result.sandbox.document.head, (node) => typeof node.text === 'string')
+    .map((node) => node.text)
+    .join('\n');
+}
+
+function jpegSize(buf) {
+  let i = 2;
+  while (i + 9 < buf.length) {
+    if (buf[i] !== 0xff) break;
+    while (buf[i] === 0xff) i += 1;
+    const marker = buf[i];
+    i += 1;
+    if (marker === 0xd9 || marker === 0xda) break;
+    if (marker === 0x01 || (marker >= 0xd0 && marker <= 0xd7)) continue;
+    const len = buf.readUInt16BE(i);
+    const sof =
+      (marker >= 0xc0 && marker <= 0xc3) ||
+      (marker >= 0xc5 && marker <= 0xc7) ||
+      (marker >= 0xc9 && marker <= 0xcb) ||
+      (marker >= 0xcd && marker <= 0xcf);
+    if (sof) return { height: buf.readUInt16BE(i + 3), width: buf.readUInt16BE(i + 5) };
+    i += len;
+  }
+  throw new Error('JPEG has no frame');
+}
+
+test('the bubble shows Lucy’s photo, an orange CTA, and an L badge if the photo fails', async () => {
+  const file = path.join(root, 'lucy-avatar.jpg');
+  const buf = fs.readFileSync(file);
+  assert.ok(buf.length > 0);
+  assert.equal(buf.length, 6430);
+  assert.equal(buf[0], 0xff);
+  assert.equal(buf[1], 0xd8);
+  assert.equal(buf[buf.length - 2], 0xff);
+  assert.equal(buf[buf.length - 1], 0xd9);
+  assert.deepEqual(jpegSize(buf), { width: 160, height: 160 });
+
+  const storage = new Map();
+  storage.set('wv_site_first_seen', '1000');
+  const shown = run(source, {
+    host: 'gobizit.ai',
+    pathname: '/contact-us/',
+    storage,
+    clock: 200_000,
+    response: { status: 200, body: { ok: true, lang: 'en', message: 'Hi there' } }
+  });
+  await new Promise((resolve) => setImmediate(resolve));
+
+  const imgs = collect(shown.body, (node) => node.tag === 'img');
+  assert.equal(imgs.length, 1);
+  assert.match(imgs[0].src, /\/lucy-avatar\.jpg$/);
+  assert.equal(imgs[0].alt, 'Lucy');
+  assert.equal(typeof imgs[0].onerror, 'function');
+
+  const css = styleText(shown);
+  assert.match(css, /\.wv-avatar\{[^}]*width:40px/);
+  assert.match(css, /\.wv-avatar\{[^}]*height:40px/);
+  assert.match(css, /\.wv-avatar\{[^}]*border-radius:50%/);
+  assert.match(css, /\.wv-avatar\{[^}]*object-fit:cover/);
+  assert.match(css, /\.wv-cta\{[^}]*background:\s*(#ff8543|rgb\(\s*255\s*,\s*133\s*,\s*67\s*\))/i);
+  assert.match(css, /\.wv-cta\{[^}]*color:\s*(#ffffff|#fff)\b/i);
+  assert.match(css, /\.wv-cta\{[^}]*font-weight:600/);
+  assert.match(css, /\.wv-cta:hover[^}]*background:\s*#e86f2e/i);
+  assert.match(css, /\.wv-fallback\{[^}]*background:\s*(#ff8543|rgb\(\s*255\s*,\s*133\s*,\s*67\s*\))/i);
+  assert.match(css, /\.wv-body a\{[^}]*color:\s*#d95d1e/i);
+  assert.doesNotMatch(css, /#2563eb|#1d4ed8|#7c3aed/i);
+
+  imgs[0].onerror();
+  assert.equal(collect(shown.body, (node) => node.tag === 'img').length, 0);
+  const badges = collect(shown.body, (node) => node.className === 'wv-avatar wv-fallback');
+  assert.equal(badges.length, 1);
+  assert.equal(badges[0].tag, 'span');
+  assert.deepEqual(collect(badges[0], (node) => node.text).map((node) => node.text), ['L']);
 });
