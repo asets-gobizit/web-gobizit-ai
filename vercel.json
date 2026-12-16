@@ -383,6 +383,15 @@
   ],
   "headers": [
     {
+      "source": "/card/alcides/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+        }
+      ]
+    },
+    {
       "source": "/wp-content/(.*)",
       "headers": [
         {
