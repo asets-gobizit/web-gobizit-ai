@@ -264,6 +264,30 @@ body {
 .elementor-element.gbz-header-badge img { display: block; height: 65px !important; width: auto !important; max-width: none !important; }
 .elementor-element.gbz-header-badge .gbz-cert-popup img { height: auto !important; width: 100% !important; max-width: 100% !important; }
 
+/* Shine: a soft band of light sweeps across the header badge every 3.5 seconds,
+   with the same gradient and timing as the badge on gobizit.com.
+   Masked with the badge image so the light only touches the badge itself. */
+.gbz-header-badge a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	pointer-events: none;
+	background: linear-gradient(110deg, rgba(255,255,255,0) 38%, rgba(255,255,255,0.85) 50%, rgba(255,255,255,0) 62%) no-repeat;
+	background-size: 250% 100%;
+	background-position: 150% 0;
+	-webkit-mask: url(/wp-content/uploads/2026/11/zoho-ai-enabled-partner-badge.png) center / 100% 100% no-repeat;
+	mask: url(/wp-content/uploads/2026/11/zoho-ai-enabled-partner-badge.png) center / 100% 100% no-repeat;
+	animation: gbz-badge-shine 3.5s ease-in-out 1s infinite;
+}
+@keyframes gbz-badge-shine {
+	0% { background-position: 150% 0; }
+	35%, 100% { background-position: -50% 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.gbz-header-badge a::after { animation: none; display: none; }
+}
+
 /* Keep the header (and its popup) above page content and the Premium mega-menu (~10003). */
 .elementor-location-header,
 #header {
