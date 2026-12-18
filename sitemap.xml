@@ -144,6 +144,22 @@
   <url>
     <loc>https://gobizit.ai/services/gohighlevel/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/gohighlevel/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/gohighlevel/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/gohighlevel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/gohighlevel/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/es/services/gohighlevel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/gohighlevel/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/gohighlevel/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/gohighlevel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/gohighlevel/" />
+  </url>
+  <url>
+    <loc>https://gobizit.ai/fr/services/gohighlevel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gobizit.ai/services/gohighlevel/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gobizit.ai/es/services/gohighlevel/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gobizit.ai/fr/services/gohighlevel/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gobizit.ai/services/gohighlevel/" />
   </url>
   <url>

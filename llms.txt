@@ -21,6 +21,7 @@
 - [Servicios](https://gobizit.ai/es/services/): Agentes de IA, automatización e integración CRM.
 - [AI Jumpstart (ES)](https://gobizit.ai/es/services/ai-jumpstart/): Auditoría gratuita de tareas con IA en 20 minutos: mapea las tareas recurrentes, puntúa lo que la IA puede asumir y prioriza por dónde empezar.
 - [Agente Telefónico con IA (ES)](https://gobizit.ai/es/services/ai-phone-agent/): Recepcionista de voz con IA 24/7 que atiende llamadas en español e inglés, cualifica, agenda reuniones y transfiere a una persona. Demo: +1 213 212 3101.
+- [GoHighLevel (ES)](https://gobizit.ai/es/services/gohighlevel/): Plataforma todo en uno de CRM, embudos, bandeja de entrada, reservas, pagos, reseñas e IA. GoBizIT es afiliado de HighLevel; prueba gratis de 14 días.
 - [Servicios de IA para Zoho (ES)](https://gobizit.ai/es/services/zoho-ai-services/): Zoho MCP, agentes de IA y aplicaciones en Zoho Catalyst.
 - [Soluciones](https://gobizit.ai/es/solutions/): Soluciones prácticas de IA para ventas B2B.
 - [Nuestro enfoque](https://gobizit.ai/es/our-approach/): Metodología de diagnóstico e implementación.
@@ -32,6 +33,7 @@
 - [Services](https://gobizit.ai/fr/services/): Agents IA, automatisation et intégration CRM.
 - [AI Jumpstart (FR)](https://gobizit.ai/fr/services/ai-jumpstart/): Audit gratuit des tâches par l'IA en 20 minutes : recense les tâches récurrentes, évalue ce que l'IA peut prendre en charge et indique par où commencer.
 - [Agent téléphonique IA (FR)](https://gobizit.ai/fr/services/ai-phone-agent/): Réceptionniste vocal IA 24 h/24 et 7 j/7 qui répond aux appels, qualifie, prend des rendez-vous et transfère à une personne. Démo : +1 213 212 3101.
+- [GoHighLevel (FR)](https://gobizit.ai/fr/services/gohighlevel/): Plateforme tout-en-un : CRM, tunnels de vente, messagerie, réservations, paiements, avis et IA. GoBizIT est affilié HighLevel ; essai gratuit de 14 jours.
 - [Services Zoho AI (FR)](https://gobizit.ai/fr/services/zoho-ai-services/): Zoho MCP, agents IA et applications Zoho Catalyst.
 - [Solutions](https://gobizit.ai/fr/solutions/): Solutions IA pratiques pour la vente B2B.
 - [Notre approche](https://gobizit.ai/fr/our-approach/): Méthodologie de diagnostic et de mise en œuvre.
