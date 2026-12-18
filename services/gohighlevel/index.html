@@ -464,6 +464,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .ghl a.ghl-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:"Basiersquare Webfont","Inter",Sans-serif;font-size:18px;font-weight:600;line-height:1.2;border-radius:14px;padding:17px 30px;text-decoration:none;cursor:pointer;position:relative;border:0;transition:transform .2s,box-shadow .2s,background .2s,color .2s}
 .ghl a.ghl-btn svg{width:18px;height:18px;flex:none;transition:transform .2s}
 .ghl a.ghl-btn:hover svg{transform:translateX(4px)}
+.ghl a#ghl-demo-open:hover svg{transform:scale(1.15)}
 .ghl a.ghl-btn--go{background:linear-gradient(100deg,#4F6BFF,#22C8E8 60%,#22D3B5);background-size:160% 100%;color:#fff!important;box-shadow:0 12px 34px rgba(46,140,255,.45),inset 0 1px 0 rgba(255,255,255,.35)}
 .ghl a.ghl-btn--go:hover{transform:translateY(-2px);background-position:100% 0;box-shadow:0 18px 44px rgba(34,211,238,.5),inset 0 1px 0 rgba(255,255,255,.35)}
 .ghl a.ghl-btn--ghost{background:rgba(255,255,255,.06);color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3)}
@@ -554,6 +555,21 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .ghl-vid-head h2{color:#fff;margin-bottom:10px}
 .ghl-vid-head p{color:#AEB6E0;margin:0}
 @media (max-width:640px){.ghl-vid{border-radius:18px}.ghl-vid-hit{padding:14px;font-size:14px}.ghl-vid-hit .cap{display:none}.ghl-vid-hit{justify-content:center}.ghl-vid-hit .go{padding:10px 16px}}
+
+/* demo pop-up */
+.ghl-modal{position:fixed;inset:0;z-index:2147483600;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(4,7,28,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.ghl-modal.on{display:flex;animation:ghlFade .25s ease}
+@keyframes ghlFade{from{opacity:0}}
+.ghl-modal-box{position:relative;width:min(1100px,100%);max-height:100%;animation:ghlPop .35s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes ghlPop{from{opacity:0;transform:translateY(20px) scale(.95)}}
+.ghl-modal-frame{position:relative;aspect-ratio:16/9;max-height:calc(100vh - 170px);margin:0 auto;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.18),0 40px 120px rgba(0,0,0,.7),0 0 140px rgba(46,140,255,.4)}
+.ghl-modal-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ghl-modal-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:18px;color:#DCE2FF;font-family:"Basiersquare Webfont","Inter",Sans-serif;font-weight:600;font-size:18px}
+.ghl .ghl-modal-bar a.ghl-btn{font-size:16.5px;padding:14px 24px;white-space:nowrap}
+.ghl .ghl-modal-x{position:absolute;top:-18px;right:-18px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;padding:0;background:#fff;color:#14162B;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform .2s}
+.ghl .ghl-modal-x:hover,.ghl .ghl-modal-x:focus{background:#fff;color:#14162B;transform:rotate(90deg) scale(1.06)}
+.ghl-modal-x svg{width:18px;height:18px}
+@media (max-width:640px){.ghl-modal{padding:14px}.ghl-modal-frame{border-radius:14px}.ghl .ghl-modal-x{top:-52px;right:0}.ghl-modal-bar{flex-direction:column;text-align:center;font-size:16px}.ghl .ghl-modal-bar a.ghl-btn{width:100%}}
 
 /* stats */
 .ghl-stats{margin-top:64px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.1)}
@@ -760,7 +776,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     <p class="ghl-hero-sub">GoHighLevel puts your CRM, website, funnels, inbox, calendar, payments, reviews and AI assistants behind a single login. Stop paying for a dozen tools that don't talk to each other, and stop losing the leads that fall between them.</p>
     <div class="ghl-btns">
      <a class="ghl-btn ghl-btn--go" href="https://www.gohighlevel.com/?fp_ref=danny-653735" target="_blank" rel="sponsored noopener">Start your 14-day free trial <svg><use href="#g-arrow"/></svg></a>
-     <a class="ghl-btn ghl-btn--ghost" href="https://www.gohighlevel.com/?fp_ref=danny-653735" target="_blank" rel="sponsored noopener">See it in action</a>
+     <a class="ghl-btn ghl-btn--ghost" id="ghl-demo-open" href="https://www.gohighlevel.com/?fp_ref=danny-653735" target="_blank" rel="sponsored noopener" aria-haspopup="dialog"><svg style="width:16px;height:16px" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>See it in action</a>
     </div>
     <ul class="ghl-ticks">
      <li><svg><use href="#g-check"/></svg>14 days free</li>
@@ -1075,6 +1091,15 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
  </div>
 </section>
 
+<!-- ============ DEMO POP-UP ============ -->
+<div class="ghl-modal" id="ghl-demo" role="dialog" aria-modal="true" aria-label="GoHighLevel demo video" hidden>
+ <div class="ghl-modal-box">
+  <button class="ghl-modal-x" id="ghl-demo-x" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="ghl-modal-frame"><iframe id="ghl-demo-yt" title="GoHighLevel demo video" data-src="https://www.youtube-nocookie.com/embed/bACKA6yVa2Q?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=bACKA6yVa2Q&amp;playsinline=1&amp;rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <div class="ghl-modal-bar"><span>Like what you see? Try it yourself, free for 14 days.</span><a class="ghl-btn ghl-btn--go" href="https://www.gohighlevel.com/?fp_ref=danny-653735" target="_blank" rel="sponsored noopener">Start your free trial <svg><use href="#g-arrow"/></svg></a></div>
+ </div>
+</div>
+
 <script>
 (function(){
  var root=document.querySelector('main.ghl');if(!root)return;
@@ -1143,6 +1168,17 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
    else if(e.key==='ArrowLeft'){e.preventDefault();pick((i-1+tabs.length)%tabs.length,true);}
   });
  });
+
+ /* demo pop-up */
+ var dm=root.querySelector('#ghl-demo'),dOpen=root.querySelector('#ghl-demo-open'),dX=root.querySelector('#ghl-demo-x'),dYt=root.querySelector('#ghl-demo-yt');
+ if(dm&&dOpen&&dYt){
+  var openDemo=function(e){e.preventDefault();dYt.src=dYt.getAttribute('data-src');dm.hidden=false;dm.classList.add('on');document.documentElement.style.overflow='hidden';dX.focus();};
+  var closeDemo=function(){if(dm.hidden)return;dm.classList.remove('on');dm.hidden=true;dYt.removeAttribute('src');document.documentElement.style.overflow='';dOpen.focus();};
+  dOpen.addEventListener('click',openDemo);
+  dX.addEventListener('click',closeDemo);
+  dm.addEventListener('click',function(e){if(e.target===dm)closeDemo();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDemo();});
+ }
 
  /* mock tilt */
  var stage=root.querySelector('.ghl-stage'),mock=root.querySelector('.ghl-mock');
