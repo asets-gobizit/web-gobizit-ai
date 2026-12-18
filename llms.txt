@@ -7,6 +7,7 @@
 - [Home](https://gobizit.ai/): AI-powered CRM and RevOps consulting.
 - [Services](https://gobizit.ai/services/): AI agents, RevOps, CRM integration, and lead-to-cash optimization.
 - [AI Jumpstart](https://gobizit.ai/services/ai-jumpstart/): Free 20-minute AI task audit prompt that maps recurring business tasks, scores what AI can take over, and ranks where to start.
+- [GoHighLevel](https://gobizit.ai/services/gohighlevel/): All-in-one CRM, funnels, inbox, booking, payments, reviews and AI platform. GoBizIT is a HighLevel affiliate; 14-day free trial.
 - [AI Phone Agent](https://gobizit.ai/services/ai-phone-agent/): 24/7 AI voice receptionist that answers business calls in English and Spanish, qualifies callers, books meetings and transfers to a human on request. Live demo: +1 213 212 3101.
 - [Solutions](https://gobizit.ai/solutions/): Practical AI solutions for B2B sales and marketing operations.
 - [Our approach](https://gobizit.ai/our-approach/): How GoBizIT diagnoses, designs, and implements connected revenue systems.
