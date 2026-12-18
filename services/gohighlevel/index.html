@@ -654,6 +654,28 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .ghl-wave i:nth-child(2n){animation-delay:.12s}.ghl-wave i:nth-child(3n){animation-delay:.3s}.ghl-wave i:nth-child(5n){animation-delay:.45s}.ghl-wave i:nth-child(7n){animation-delay:.6s}
 @keyframes ghlWave{0%,100%{height:22%}50%{height:100%}}
 
+/* small card animations, same style as the voice wave */
+.ghl-aicard{display:flex;flex-direction:column}.ghl-aicard p{flex:1 0 auto}
+.ghl-mini{flex:none;display:flex;align-items:center;gap:6px;height:26px;margin-top:18px}
+.ghl-mini-chat i{display:flex;align-items:center;justify-content:center;gap:3px;height:20px;padding:0 9px;border-radius:10px 10px 10px 3px;background:#E4E9FF;animation:ghlBub 3.6s ease-in-out infinite}
+.ghl-mini-chat i:nth-child(1){width:46px}
+.ghl-mini-chat i:nth-child(2){width:38px;border-radius:10px 10px 3px 10px;background:linear-gradient(90deg,#4F6BFF,#22D3B5);animation-delay:1.2s}
+.ghl-mini-chat i:nth-child(3){width:30px;animation-delay:2.4s}
+.ghl-mini-chat b{width:4px;height:4px;border-radius:50%;background:#4F6BFF;animation:ghlDot 1s infinite}
+.ghl-mini-chat i:nth-child(2) b{background:#fff}
+.ghl-mini-chat b:nth-child(2){animation-delay:.15s}.ghl-mini-chat b:nth-child(3){animation-delay:.3s}
+@keyframes ghlBub{0%,100%{opacity:.35;transform:translateY(2px)}18%,60%{opacity:1;transform:none}}
+.ghl-mini-stars{gap:4px}
+.ghl-mini-stars svg{width:22px;height:22px;animation:ghlStar 3.2s ease-in-out infinite}
+.ghl-mini-stars svg:nth-child(2){animation-delay:.22s}.ghl-mini-stars svg:nth-child(3){animation-delay:.44s}.ghl-mini-stars svg:nth-child(4){animation-delay:.66s}.ghl-mini-stars svg:nth-child(5){animation-delay:.88s}
+@keyframes ghlStar{0%,8%{opacity:.22;transform:scale(.8)}22%,78%{opacity:1;transform:scale(1)}100%{opacity:.22;transform:scale(.8)}}
+.ghl-mini-write{flex-direction:column;align-items:flex-start;justify-content:center;gap:5px}
+.ghl-mini-write i{display:block;height:5px;border-radius:3px;background:linear-gradient(90deg,#4F6BFF,#22D3B5);width:0;animation:ghlWrite 4s ease-in-out infinite}
+.ghl-mini-write i:nth-child(1){--w:118px}
+.ghl-mini-write i:nth-child(2){--w:92px;animation-delay:.5s}
+.ghl-mini-write i:nth-child(3){--w:64px;animation-delay:1s}
+@keyframes ghlWrite{0%{width:0;opacity:1}30%,75%{width:var(--w);opacity:1}90%,100%{width:var(--w);opacity:0}}
+
 /* ============ WHO ============ */
 .ghl-who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
 .ghl-whocard{background:#fff;border-radius:22px;padding:26px 24px;box-shadow:inset 0 0 0 1.5px var(--g-line);display:flex;gap:16px;align-items:flex-start;transition:transform .25s,box-shadow .25s}
@@ -747,6 +769,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="ghlMiniG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F6BFF"/><stop offset="1" stop-color="#22D3B5"/></linearGradient>
 <symbol id="g-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
 <symbol id="g-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 <symbol id="g-spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
@@ -969,9 +992,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
   </div>
   <div class="ghl-ai">
    <div class="ghl-aicard ghl-rv"><span class="ic"><svg><use href="#g-phone"/></svg></span><h3>Voice AI</h3><p>Picks up your business line, answers questions, takes details and books the appointment.</p><div class="ghl-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-   <div class="ghl-aicard ghl-rv" style="--d:.08s"><span class="ic"><svg><use href="#g-chat"/></svg></span><h3>Conversation AI</h3><p>Replies on SMS, web chat, WhatsApp and social DMs in your tone, and moves leads toward a booking.</p></div>
-   <div class="ghl-aicard ghl-rv" style="--d:.16s"><span class="ic"><svg><use href="#g-star"/></svg></span><h3>Reviews AI</h3><p>Requests reviews after each job and drafts a thoughtful reply to every one that comes in.</p></div>
-   <div class="ghl-aicard ghl-rv" style="--d:.24s"><span class="ic"><svg><use href="#g-pen"/></svg></span><h3>Content AI</h3><p>Drafts emails, social posts, funnel copy and images so campaigns go out this week, not next quarter.</p></div>
+   <div class="ghl-aicard ghl-rv" style="--d:.08s"><span class="ic"><svg><use href="#g-chat"/></svg></span><h3>Conversation AI</h3><p>Replies on SMS, web chat, WhatsApp and social DMs in your tone, and moves leads toward a booking.</p><div class="ghl-mini ghl-mini-chat" aria-hidden="true"><i><b></b><b></b><b></b></i><i><b></b><b></b><b></b></i><i><b></b><b></b><b></b></i></div></div>
+   <div class="ghl-aicard ghl-rv" style="--d:.16s"><span class="ic"><svg><use href="#g-star"/></svg></span><h3>Reviews AI</h3><p>Requests reviews after each job and drafts a thoughtful reply to every one that comes in.</p><div class="ghl-mini ghl-mini-stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="url(#ghlMiniG)"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="url(#ghlMiniG)"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="url(#ghlMiniG)"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="url(#ghlMiniG)"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><svg viewBox="0 0 24 24" fill="url(#ghlMiniG)"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></div></div>
+   <div class="ghl-aicard ghl-rv" style="--d:.24s"><span class="ic"><svg><use href="#g-pen"/></svg></span><h3>Content AI</h3><p>Drafts emails, social posts, funnel copy and images so campaigns go out this week, not next quarter.</p><div class="ghl-mini ghl-mini-write" aria-hidden="true"><i></i><i></i><i></i></div></div>
   </div>
  </div>
 </section>
