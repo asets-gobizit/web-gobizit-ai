@@ -3,18 +3,23 @@ Allow: /
 
 User-agent: GPTBot
 Allow: /
+Disallow: /card/alcides/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /card/alcides/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /card/alcides/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /card/alcides/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /card/alcides/
 
 Sitemap: https://gobizit.ai/sitemap.xml
 
