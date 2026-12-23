@@ -2,6 +2,34 @@
 <html lang="es">
 <head>
 <script id="pagesenseCode">!function(){var e="1.0",t=document,a=window,n="zps-page-screen",r=t.head||t.getElementsByTagName("head")[0],i=t.getElementById("pagesenseCode");if(!t.getElementById(n)){var o=t.createElement("style");o.type="text/css",o.id=n;var s="body { background: transparent !important; opacity: 0 !important; visibility: hidden !important; } html { opacity: 0 !important; visibility: hidden !important; }";o.styleSheet?o.styleSheet.cssText=s:o.appendChild(t.createTextNode(s)),r.firstChild?r.insertBefore(o,r.firstChild):r.appendChild(o),a._ps_conf={};var c={addScript:function(e){try{var n=t.createElement("script");if(n.type="text/javascript",n.async=!0,e.src?n.src=e.src:e.text&&(void 0!==n.text?n.text=e.text:n.appendChild(t.createTextNode(e.text))),i&&i.getAttribute){var o=i.getAttribute("nonce");o&&n.setAttribute("nonce",o)}n.onload=n.onreadystatechange=function(){this.readyState&&"loaded"!==this.readyState&&"complete"!==this.readyState||(n.onload=n.onreadystatechange=null,a._ps_conf&&a._ps_conf.pauseRenderForManualActivation?clearTimeout(d):c.revealPage())},n.onerror=function(){c.revealPage()},r.appendChild(n)}catch(e){throw c.revealPage(),e}},revealPage:function(){var e=t.getElementById(n);e&&e.parentNode&&e.parentNode.removeChild(e)}},d=setTimeout((function(){c.revealPage()}),1e4),p=c.revealPage;c.revealPage=function(){clearTimeout(d),p()};try{a._ps_conf&&a._ps_conf.pauseRenderForManualActivation&&(a.pagesense=a.pagesense||[],a.pagesense.push=function(e){e&&"activate"==e[0]&&c&&c.revealPage()}),a._ps_conf?a._ps_conf.version=e:a._ps_conf={version:e},c.addScript({src:"https://cdn.pagesense.io/js/kiwicrm/3ac28262b3284ff1b2c96c56a50914ba.js"})}catch(e){c.revealPage()}}}();</script>
+<!-- Google Consent Mode v2 + GA4 (analytics only) -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+  analytics_storage: 'denied',
+  wait_for_update: 500
+});
+try {
+  if (localStorage.getItem('gobizit_cookie_consent_v1') === 'granted') {
+    gtag('consent', 'update', {
+      analytics_storage: 'granted',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+  }
+} catch (e) {}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H9E53GB96N"></script>
+<script>
+gtag('js', new Date());
+gtag('config', 'G-H9E53GB96N', { send_page_view: true });
+</script>
+<!-- /Google Consent Mode v2 + GA4 -->
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <link href="https://gmpg.org/xfn/11" rel="profile"/>
@@ -1556,6 +1584,155 @@ var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/gobizit.ai\/wp-admin\/adm
 
 
 
+<!-- Cookie consent banner + GoHighLevel click tracking -->
+<style id="gbz-consent-css">
+#gbz-consent,#gbz-consent *{box-sizing:border-box}
+#gbz-consent{position:fixed;right:280px;bottom:72px;left:auto;z-index:2147483000;width:min(320px,calc(100vw - 304px));background:#FFFFFF;color:#132091;border:1px solid rgba(19,32,145,.14);border-radius:14px;box-shadow:0 10px 28px rgba(19,32,145,.16);padding:12px;font:13px/1.4 Arial,Helvetica,sans-serif}
+#gbz-consent[hidden],#gbz-consent-reopen[hidden]{display:none!important}
+#gbz-consent p{margin:0 0 8px;color:#1f2937}
+#gbz-consent a{color:#3460A9;text-decoration:underline}
+#gbz-consent .gbz-consent-actions{display:flex;gap:8px;flex-wrap:wrap}
+#gbz-consent button{appearance:none;display:inline-flex!important;align-items:center;justify-content:center;border-radius:999px;padding:8px 14px;font:700 13px/1.2 Arial,Helvetica,sans-serif;cursor:pointer;min-height:34px}
+#gbz-consent-accept{background:#E26034!important;border:1px solid #E26034!important;color:#fff!important}
+#gbz-consent-decline{background:#fff!important;border:1px solid #3460A9!important;color:#132091!important}
+#gbz-consent button:focus-visible,#gbz-consent-reopen:focus-visible{outline:2px solid #3460A9;outline-offset:2px}
+#gbz-consent-reopen{position:fixed;right:280px;bottom:72px;left:auto;z-index:2147483000;display:inline-flex!important;align-items:center;background:#fff;color:#132091;border:1px solid rgba(19,32,145,.18);border-radius:999px;box-shadow:0 6px 18px rgba(19,32,145,.14);padding:7px 12px;font:700 12px/1.2 Arial,Helvetica,sans-serif;cursor:pointer}
+@media (max-width:1100px){
+  #gbz-consent{right:16px;left:auto;bottom:72px;width:min(320px,calc(100vw - 32px))}
+  #gbz-consent-reopen{right:16px;left:auto;bottom:72px}
+}
+@media (max-width:1024px){
+  #gbz-consent{top:116px;bottom:auto;left:12px;right:12px;width:auto}
+  #gbz-consent-reopen{top:116px;bottom:auto;left:auto;right:12px}
+}
+</style>
+<div id="gbz-consent" role="dialog" aria-label="Consentimiento de cookies" aria-live="polite" hidden>
+  <p>Usamos cookies de analítica para medir cómo se usa esta página. Las cookies publicitarias permanecen desactivadas. <a href="/es/privacy-policy/">Política de privacidad</a></p>
+  <div class="gbz-consent-actions">
+    <button type="button" id="gbz-consent-accept">Aceptar</button>
+    <button type="button" id="gbz-consent-decline">Rechazar</button>
+  </div>
+</div>
+<button type="button" id="gbz-consent-reopen" hidden aria-label="Volver a abrir las preferencias de cookies">Preferencias de cookies</button>
+<script>
+(function(){
+  var CONSENT_KEY = 'gobizit_cookie_consent_v1';
+  var UTM_KEY = 'gobizit_ghl_utms_v1';
+  var UTM_FIELDS = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+  var PAGE_LANG = 'es';
+  var banner = document.getElementById('gbz-consent');
+  var reopenBtn = document.getElementById('gbz-consent-reopen');
+  var acceptBtn = document.getElementById('gbz-consent-accept');
+  var declineBtn = document.getElementById('gbz-consent-decline');
+
+  function readConsent(){
+    try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
+  }
+  function writeConsent(value){
+    try { localStorage.setItem(CONSENT_KEY, value); } catch (e) {}
+  }
+  function updateConsent(analytics){
+    if (typeof gtag !== 'function') return;
+    gtag('consent', 'update', {
+      analytics_storage: analytics,
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+  }
+  function showBanner(){
+    if (!banner) return;
+    banner.hidden = false;
+    if (reopenBtn) reopenBtn.hidden = true;
+    if (acceptBtn) acceptBtn.focus();
+  }
+  function hideBanner(showReopen){
+    if (banner) banner.hidden = true;
+    if (reopenBtn) reopenBtn.hidden = !showReopen;
+  }
+  function applyChoice(granted){
+    writeConsent(granted ? 'granted' : 'denied');
+    updateConsent(granted ? 'granted' : 'denied');
+    hideBanner(true);
+  }
+
+  var stored = readConsent();
+  if (stored === 'granted' || stored === 'denied') hideBanner(true);
+  else showBanner();
+
+  if (acceptBtn) acceptBtn.addEventListener('click', function(){ applyChoice(true); });
+  if (declineBtn) declineBtn.addEventListener('click', function(){ applyChoice(false); });
+  if (reopenBtn) reopenBtn.addEventListener('click', function(){ showBanner(); });
+
+  function captureUtms(){
+    var saved = {};
+    try {
+      saved = JSON.parse(sessionStorage.getItem(UTM_KEY) || '{}') || {};
+    } catch (e) { saved = {}; }
+    var incoming = {};
+    var found = false;
+    try {
+      var params = new URLSearchParams(window.location.search);
+      UTM_FIELDS.forEach(function(key){
+        var value = params.get(key);
+        if (value) { incoming[key] = value; found = true; }
+      });
+    } catch (e) {}
+    if (found) {
+      saved = incoming;
+      try { sessionStorage.setItem(UTM_KEY, JSON.stringify(saved)); } catch (e) {}
+    }
+    return saved;
+  }
+  var storedUtms = captureUtms();
+
+  function eventPayload(extra){
+    var payload = {
+      page_language: PAGE_LANG,
+      transport_type: 'beacon'
+    };
+    UTM_FIELDS.forEach(function(key){
+      if (storedUtms[key]) payload[key] = storedUtms[key];
+    });
+    if (extra) {
+      Object.keys(extra).forEach(function(key){ payload[key] = extra[key]; });
+    }
+    return payload;
+  }
+  function ctaLocation(anchor){
+    if (anchor.closest && anchor.closest('#ghl-demo')) return 'demo_modal';
+    var section = anchor.closest ? anchor.closest('section') : null;
+    if (!section) return 'page';
+    if (section.id) return section.id;
+    var classes = (section.className || '').toString().trim().split(/\s+/);
+    return classes[0] || 'section';
+  }
+  function track(name, extra){
+    if (typeof gtag !== 'function') return;
+    gtag('event', name, eventPayload(extra));
+  }
+
+  document.addEventListener('click', function(e){
+    var node = e.target;
+    if (!node || !node.closest) return;
+    var demoOpen = node.closest('#ghl-demo-open');
+    if (demoOpen) {
+      track('ghl_demo_open');
+      return;
+    }
+    var anchor = node.closest('a[href*="gohighlevel.com"]');
+    if (!anchor || anchor.id === 'ghl-demo-open') return;
+    var href = anchor.href || anchor.getAttribute('href') || '';
+    if (href.indexOf('fp_ref=') === -1) return;
+    track('ghl_affiliate_click', {
+      link_url: href,
+      cta_text: (anchor.innerText || '').trim().slice(0, 80),
+      cta_location: ctaLocation(anchor)
+    });
+  });
+})();
+</script>
+<!-- /Cookie consent banner + GoHighLevel click tracking -->
 <!-- Zoho SalesIQ -->
 <script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.com/widget?wc=siqaea3e08bb371e4b7e753ce6dcff9b12e70b4bf87fe699ac62ef491a1f46b447b" defer></script>
 <!-- /Zoho SalesIQ -->
